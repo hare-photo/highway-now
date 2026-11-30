@@ -9,7 +9,23 @@
 
 ## 状態
 
-設計書 v0.4。実装はフェーズ0（調査と準備）から開始する。
+設計書 v0.4.1。フェーズ0（調査と準備）の手順書を作成済み：
+
+- 利用規約の確認リスト：[docs/phase0/tos-checklist.md](docs/phase0/tos-checklist.md)
+- 元データの調べ方：[docs/phase0/data-source-investigation.md](docs/phase0/data-source-investigation.md)
+- 準備の手順（Cloudflare・GitHub Pages・Google Cloud）：[docs/phase0/setup.md](docs/phase0/setup.md)
+
+## フォルダの構成（案）
+
+| フォルダ | 中身 | 作る時期 |
+|---|---|---|
+| `docs/` | 設計書・調査メモ | 済み |
+| `docs/phase0/` | 規約の確認リスト、元データの調べ方、準備の手順 | フェーズ0 |
+| `data/places/` | 地点辞書（IC・JCT・路線・方面） | フェーズ1 |
+| `tools/` | 地点辞書の下書きを作る道具 | フェーズ1 |
+| `web/` | 画面（GitHub Pages で公開するのはこのフォルダだけ） | フェーズ2 |
+| `worker/` | 裏方（Cloudflare Workers） | フェーズ2〜3 |
+| `private/` | 公開しない手元メモ（GitHub には送らない） | フェーズ0 |
 
 ## 注意
 

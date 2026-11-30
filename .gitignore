@@ -14,3 +14,6 @@ dist/
 .DS_Store
 .vscode/
 .idea/
+
+# 公開しない手元メモ（フェーズ0の元データの保存先など）
+private/
