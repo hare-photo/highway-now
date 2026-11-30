@@ -9,7 +9,7 @@
 
 ## 状態
 
-設計書 v0.4.1。フェーズ0（調査と準備）の手順書を作成済み：
+設計書 v0.4.2。フェーズ0（調査と準備）の手順書を作成済み：
 
 - 利用規約の確認リスト：[docs/phase0/tos-checklist.md](docs/phase0/tos-checklist.md)
 - 元データの調べ方：[docs/phase0/data-source-investigation.md](docs/phase0/data-source-investigation.md)
